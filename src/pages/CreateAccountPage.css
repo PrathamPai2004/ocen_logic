@@ -1,0 +1,203 @@
+.create-account-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.create-account-topbar {
+  position: sticky;
+  top: 12px;
+  z-index: 15;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 22px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+}
+
+.create-account-title {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: #0f172a;
+}
+
+.create-account-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.create-account-error-summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 1px solid #fecaca;
+  background-color: #fef2f2;
+  color: #b91c1c;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.create-account-error-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.create-account-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 20px 24px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-section-banner {
+  margin: 0;
+  padding: 10px 16px;
+  background-color: #f1f5f9;
+  border-radius: 4px;
+  text-align: center;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #1e293b;
+}
+
+.form-section-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.form-cell {
+  display: grid;
+  grid-template-columns: minmax(130px, 43%) minmax(0, 1fr);
+  align-items: center;
+  gap: 14px;
+  padding: 14px 18px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.form-cell:nth-child(odd) {
+  border-right: 1px solid #e2e8f0;
+}
+
+.form-cell--textarea {
+  align-items: start;
+}
+
+.form-cell-label {
+  font-size: 0.84375rem;
+  font-weight: 500;
+  color: #334155;
+  line-height: 1.35;
+}
+
+.required-star {
+  color: #dc2626;
+  margin-left: 2px;
+  font-weight: 600;
+}
+
+.form-cell-control-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.crm-input,
+.crm-select,
+.crm-textarea {
+  width: 100%;
+  max-width: 300px;
+  padding: 8px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background-color: #ffffff;
+  font-family: inherit;
+  font-size: 0.84375rem;
+  color: #0f172a;
+  transition:
+    border-color 140ms ease,
+    box-shadow 140ms ease;
+}
+
+.crm-input,
+.crm-select {
+  height: 36px;
+}
+
+.crm-textarea {
+  min-height: 68px;
+  resize: vertical;
+}
+
+.crm-input::placeholder,
+.crm-textarea::placeholder {
+  color: #94a3b8;
+}
+
+.crm-input:focus,
+.crm-select:focus,
+.crm-textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+}
+
+.crm-control--error {
+  border-color: #dc2626;
+  background-color: #fffafa;
+}
+
+.crm-control-error {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #b91c1c;
+}
+
+@media (max-width: 1024px) {
+  .form-section-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-cell:nth-child(odd) {
+    border-right: none;
+  }
+
+  .crm-input,
+  .crm-select,
+  .crm-textarea {
+    max-width: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .create-account-card {
+    padding: 16px;
+  }
+
+  .form-cell {
+    grid-template-columns: 1fr;
+    gap: 6px;
+    padding: 12px 6px;
+  }
+}
